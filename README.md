@@ -1,6 +1,6 @@
 # Calorie Calculator
 
-A web-based nutrition tracking application designed to help users monitor daily calorie intake and maintain a healthy calorie balance.
+Developed a web-based nutrition and BMR tracking application featuring per-100g calorie data across vegetables, fruits, nuts, whole grains, and sprouts to help users monitor daily intake and manage calorie balance.
 
 ## Key Features
 - **Calorie Database:** Displays per-100g calorie estimates for common vegetables , fruits , nuts , sorouts , whole grain(carrots, broccoli, spinach, bell peppers, zucchini, apples, bananas, oranges, grapes, and kiwi).
